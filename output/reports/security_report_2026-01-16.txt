@@ -1,0 +1,13 @@
+DAILY SECURITY REPORT
+=============================================
+Total Logs Processed : 21
+Alerts Generated     : 6
+Critical Alerts      : 3
+
+Suspicious IPs:
+- 192.168.1.41
+- 192.168.1.42
+- 192.168.1.10
+- 192.168.1.20
+- 10.10.10.5
+- 192.168.1.40

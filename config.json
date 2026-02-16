@@ -1,0 +1,8 @@
+{
+  "blacklisted_ips": ["192.168.1.10", "10.10.10.5"],
+  "failed_login_threshold": 5,
+  "failed_login_window_seconds": 120,
+  "traffic_spike_threshold": 100,
+  "traffic_spike_window_seconds": 10,
+  "restricted_endpoints": ["/admin", "/secure", "/config"]
+}
